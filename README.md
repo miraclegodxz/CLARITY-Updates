@@ -1,8 +1,8 @@
-# Clarity для Windows
+# Clarity V1 для Windows
 
 Clarity помогает превратить запись стрима в короткие клипы или собрать из удачных эпизодов одно длинное видео. Можно начать с автоматического отбора, а потом проверить каждый момент, подвинуть границы и настроить кадр.
 
-**[Скачать Clarity 1.3.51 для Windows x64 в ZIP (1,69 ГБ)](https://github.com/miraclegodxz/Clarity-ClipCut/releases/download/v1.3.51/Clarity-1.3.51-Windows-x64.zip)** · [Скачать установщик напрямую](https://github.com/miraclegodxz/Clarity-ClipCut/releases/latest/download/Clarity-Setup.exe) · [История выпусков](https://github.com/miraclegodxz/Clarity-ClipCut/releases)
+**[Скачать Clarity 1.3.51 для Windows x64 в ZIP (1,69 ГБ)](https://github.com/miraclegodxz/Clarity-V1/releases/download/v1.3.51/Clarity-1.3.51-Windows-x64.zip)** · [Скачать установщик напрямую](https://github.com/miraclegodxz/Clarity-V1/releases/latest/download/Clarity-Setup.exe) · [История выпусков](https://github.com/miraclegodxz/Clarity-V1/releases)
 
 [Как работает нарезка](FAQ.md) · [Что нового](CHANGELOG.md) · [Конфиденциальность](PRIVACY.md)
 
@@ -47,7 +47,7 @@ Windows 10 или 11 x64 и Microsoft Edge WebView2. Приложение зан
 
 ## Обработка данных
 
-Распознавание речи и сборка видео выполняются на компьютере. Для базовой нарезки ключ ИИ не требуется. При использовании внешней модели сервис может получить текст задания, фрагменты расшифровки и кадры из видео. Перед включением этой функции проверьте условия и тарифы выбранного провайдера.
+При включении внешнего ИИ выбранный провайдер может получить ваше задание, фрагменты расшифровки и кадры из видео.
 
 ## Обновления
 
@@ -55,4 +55,4 @@ Windows 10 или 11 x64 и Microsoft Edge WebView2. Приложение зан
 
 При переходе с более ранней версии один раз установите 1.3.50 или новее вручную. Перед обновлением сохраните копию важных проектов.
 
-Вход в GitHub и установка GitHub CLI не нужны. Для загрузки обновлений нужен доступ к GitHub и его серверам загрузки файлов.
+Скачивать приложение и обновления можно без входа в GitHub.

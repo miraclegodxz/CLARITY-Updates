@@ -7,7 +7,7 @@
 - Названия исполняемых файлов Clarity.exe и ClarityCore.exe.
 - Переход с 1.3.50 поддерживается через дополнительное вложение на странице выпуска.
 
-[Выпуск 1.3.51](https://github.com/miraclegodxz/Clarity-ClipCut/releases/tag/v1.3.51)
+[Выпуск 1.3.51](https://github.com/miraclegodxz/Clarity-V1/releases/tag/v1.3.51)
 
 ## 1.3.50
 
@@ -16,4 +16,4 @@
 - Новый журнал и анимация модальных окон.
 - Установщик с проверяемыми обновлениями через отдельный канал.
 
-[Выпуск 1.3.50](https://github.com/miraclegodxz/Clarity-ClipCut/releases/tag/v1.3.50)
+[Выпуск 1.3.50](https://github.com/miraclegodxz/Clarity-V1/releases/tag/v1.3.50)
